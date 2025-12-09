@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mubasheera – Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #fff8f4; /* soft pastel peach */
+            background-color: #d7c7f7;
+        }
+
+        /* Header */
+        .header {
+            background: #d7c7f7; /* pastel lavender */
+            color: #4a3b72;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: #fff;
+            max-width: 1000px;
+            margin: 30px auto;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #3c3c3c;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 15px auto;
+            color: #555;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            background: #ffccd5; /* pastel pink */
+            color: #6a3f57;
+            padding: 12px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 15px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        /* About Section */
+        .about {
+            padding: 50px 20px;
+            background: #fbeeff; /* pastel lavender pink */
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 32px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            color: #444;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* Skills */
+        .skills {
+            padding: 50px 20px;
+            background: #fff;
+        }
+
+        .skills h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .skill-box {
+            background: #ffeef4; /* light rose pastel */
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Projects */
+        .projects {
+            padding: 50px 20px;
+            background: #fff8f4; /* soft peach */
+        }
+
+        .projects h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .project-box {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px auto;
+            max-width: 750px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-left: 8px solid #d7c7f7;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+            padding: 40px 20px;
+            background: #d7c7f7;
+            color: #4a3b72;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+
+        .contact p {
+            font-size: 18px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #bfb0e6;
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .skill-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        Mubasheera • Portfolio
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Hello, I'm Mubasheera 🌸</h1>
+        <p>
+            A BCA Science student from Pune who loves creating aesthetic, functional, 
+            and clean digital experiences. Passionate about web development, cybersecurity, 
+            Python, cloud computing, and UI/UX design.
+        </p>
+        <a href="#pending" class="btn">Explore My Work</a>
+    </div>
+
+    <!-- About -->
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            I’m an ambivert, creative and kind by nature.  
+            I enjoy designing soft pastel-themed layouts, learning new technologies, 
+            and building real-world projects. Currently working on a Jwellery website, 
+            and a Wedding Planner Application,DermaScan( face detection system) and I've completed projects like Hopwell Hospital,
+            Hand Gesture based air writing system in my second year project .
+            I love aesthetic layouts, soft colors, and anything that brings calmness.
+        </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="skills">
+        <h2>My Skills</h2>
+        <div class="skill-grid">
+            <div class="skill-box"><h3>HTML & CSS</h3><p>Beautiful responsive layouts</p></div>
+            <div class="skill-box"><h3>JavaScript</h3><p>Functions, arrays, objects</p></div>
+            <div class="skill-box"><h3>Python</h3><p>DSA & data handling</p></div>
+            <div class="skill-box"><h3>Cyber Security</h3><p>JS-based basics</p></div>
+            <div class="skill-box"><h3>Cloud Computing</h3><p>Cloud architecture</p></div>
+            <div class="skill-box"><h3>UI/UX</h3><p>Aesthetic pastel design</p></div>
+           
+        </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-box">
+            <h3>Hopwell Hospital Management System</h3>
+            <p>
+                A full hospital management system with patient records, doctor data, 
+                appointments and reports. Built for real-world use.
+            </p>
+        </div>
+        <div class="project-box">
+            <h3>Hand Gesture based Air writing system</h3>
+            <p>
+               Hand Gesture–Based Air Writing System
+This system allows users to write in the air using hand movements captured by a camera.
+ It tracks finger gestures, converts them into digital text, and displays the output on screen.
+ It is useful for contactless writing, accessibility, fast note-taking, and human–computer interaction. 
+            </p>
+        </div>
+
+        <div class="project-box">
+            <h3>Wedding Planner Application</h3>
+            <p>
+                A soft aesthetic wedding planning app with checklists, theme ideas, styling, 
+                and visual previews. Inspired by modern pastel designs.
+            </p>
+        </div>
+
+        <div class="project-box">
+            <h3>Portfolio Website</h3>
+            <p>
+                A personal portfolio built with pastel colors, minimal layout and smooth sections—perfectly matching my personality.
+            </p>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: shaikhmubasheera738@example.com</p>
+        <p>Pune, Maharashtra</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025 Mubasheera | Pastel Aesthetic Portfolio 🌸
+    </div>
+
+</body>
+</html>

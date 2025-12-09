@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>To-Do App</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f6f4ff;
+        padding: 30px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #5a3d99;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 600px;
+        background: #fff;
+        padding: 20px;
+        border-radius: 15px;
+        margin: 0 auto;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input {
+        width: 70%;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: #6a4bc8;
+        border: none;
+        color: #fff;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    button:hover {
+        background: #583cb0;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    li {
+        background: #f1ecff;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .time {
+        font-size: 12px;
+        color: #666;
+    }
+
+    .btns button {
+        margin-left: 8px;
+        padding: 5px 10px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+
+    .complete-btn {
+        background: #4caf50;
+    }
+
+    .edit-btn {
+        background: #ffa726;
+    }
+
+    .delete-btn {
+        background: #e53935;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>To-Do App</h1>
+
+<div class="container">
+    <div>
+        <input type="text" id="taskInput" placeholder="Enter your task..." />
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <h2>Pending Tasks</h2>
+    <ul id="pendingList"></ul>
+
+    <h2>Completed Tasks</h2>
+    <ul id="completedList"></ul>
+</div>
+
+<script>
+    function getTime() {
+        const now = new Date();
+        return now.toLocaleString();
+    }
+
+    function addTask() {
+        const taskText = document.getElementById("taskInput").value.trim();
+        if (taskText === "") {
+            alert("Please enter a task!");
+            return;
+        }
+
+        createTask(taskText, "pending", getTime());
+        document.getElementById("taskInput").value = "";
+    }
+
+    function createTask(taskText, type, time) {
+        const li = document.createElement("li");
+        li.innerHTML = `
+            <div>
+                <strong>${taskText}</strong>
+                <div class="time">Added: ${time}</div>
+            </div>
+            <div class="btns">
+                ${type === "pending" ? `<button class="complete-btn" onclick="markComplete(this)">Done</button>` : ""}
+                <button class="edit-btn" onclick="editTask(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+            </div>
+        `;
+
+        if (type === "pending") {
+            document.getElementById("pendingList").appendChild(li);
+        } else {
+            document.getElementById("completedList").appendChild(li);
+        }
+    }
+
+    function markComplete(button) {
+        const li = button.parentElement.parentElement;
+        const taskText = li.querySelector("strong").innerText;
+
+        li.remove();
+
+        const completedTime = getTime();
+        const newLi = document.createElement("li");
+        newLi.innerHTML = `
+            <div>
+                <strong>${taskText}</strong>
+                <div class="time">Completed: ${completedTime}</div>
+            </div>
+            <div class="btns">
+                <button class="edit-btn" onclick="editTask(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+            </div>
+        `;
+
+        document.getElementById("completedList").appendChild(newLi);
+    }
+
+    function editTask(button) {
+        const li = button.parentElement.parentElement;
+        const currentText = li.querySelector("strong").innerText;
+
+        const newText = prompt("Edit your task:", currentText);
+
+        if (newText && newText.trim() !== "") {
+            li.querySelector("strong").innerText = newText.trim();
+        }
+    }
+
+    function deleteTask(button) {
+        button.parentElement.parentElement.remove();
+    }
+</script>
+
+</body>
+</html>

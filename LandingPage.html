@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Landing Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9ff;
+            background-color:darkslateblue;
+        }
+
+        /* Header */
+        .header {
+            background: #6c63ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 70px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #6c63ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 50px 30px;
+            background: #eef0ff;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 17px;
+            color: #444;
+        }
+
+        /* Features Section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .feature-box h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .feature-box p {
+            color: #555;
+        }
+
+        /* Services Section */
+        .services {
+            background: #f2f3ff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .service-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 10px auto;
+            max-width: 600px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .service-box p {
+            color: #555;
+        }
+
+        /* Footer */
+        .footer {
+            background: #6c63ff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        My Awesome Landing Page
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>
+            This landing page is designed to showcase a clean layout with beautiful structure, proper alignment, and user-friendly design. It highlights creativity, spacing, colors, and well-arranged sections.
+        </p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+    <!-- About Section -->
+    <div class="about">
+        <h2>About This Project</h2>
+        <p>
+            This landing page was created using HTML and CSS to demonstrate the importance of layout, design, alignment, and content arrangement. 
+            It includes multiple sections such as a hero banner, features, services, and a footer to give a complete website look.
+        </p>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features">
+        <div class="feature-box">
+            <h3>Clean Layout</h3>
+            <p>The page is structured neatly with proper alignment and spacing.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Responsive</h3>
+            <p>It adjusts smoothly on mobile, tablet, and desktop screens.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Attractive UI</h3>
+            <p>Soft colors and modern design make the page visually appealing.</p>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>Web Design</h3>
+            <p>We create clean, beautiful, and responsive website designs for all needs.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Development</h3>
+            <p>Build functional and optimized websites using modern technologies.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Support</h3>
+            <p>We provide continuous support and updates to keep your website running smoothly.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025 My Landing Page | Designed with HTML & CSS
+    </div>
+
+</body>
+</html>
